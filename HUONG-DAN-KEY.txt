@@ -1,0 +1,4 @@
+Upload only the Music source ZIP to GitHub. Never upload the separate KeyGen ZIP or private.pem.
+Build Music as before via Actions. On first launch copy the machine code and send it to the administrator.
+Administrator: extract the separate KeyGen ZIP, run TaoKey.bat with .NET 8 SDK, paste machine code and select package 1-6. Send the resulting key to the customer.
+Time starts at key issuance (UTC), not first activation. Offline verification cannot reliably prevent clock rollback or binary patching. No remote revocation. Keep private.pem backed up privately.
